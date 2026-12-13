@@ -1,0 +1,6 @@
+{
+  "name": "جمر وخبز — مطبخ السماش برجر",
+  "description": "تجربة تفاعلية ومتجر إلكتروني لمطبخ جمر وخبز للسماش برجر بأسعار الجنيه المصري وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

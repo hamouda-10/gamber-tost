@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #110E09;
+  --surface: #19140E;
+  --surface-hi: #231C13;
+  --border-subtle: rgba(246, 238, 220, 0.11);
+  --border-mus: rgba(227, 178, 60, 0.35);
+  --ink: #F6EEDC;
+  --body: rgba(246, 238, 220, 0.86);
+  --muted: rgba(246, 238, 220, 0.56);
+  --mus: #E3B23C;
+  --ink-dark: #17130F;
+  --u: min(calc(100vw / 1440), calc(100vh / 810));
+}
+
+@media (max-width: 820px) {
+  :root {
+    --u: 1px;
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--mus);
+    color: var(--ink-dark);
+  }
+}
+
+/* Professional Arabic Ruq'ah calligraphy display voice */
+.font-ruqaa {
+  font-family: 'Aref Ruqaa', serif;
+  -webkit-text-stroke: 0.2px currentColor;
+  text-wrap: balance;
+}
+
+.font-cairo {
+  font-family: 'Cairo', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Exact story headline and eyebrow tokens */
+.story-eb {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 600;
+  color: var(--mus);
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+}
+
+.story-h {
+  font-family: 'Aref Ruqaa', serif;
+  font-weight: 700;
+  color: var(--ink);
+  -webkit-text-stroke: 0.2px currentColor;
+  text-wrap: balance;
+}
+
+.story-p {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 400;
+  color: var(--body);
+}
+
+/* Scrollbar matching dark ember stage */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #110E09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2C2318;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E3B23C;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
